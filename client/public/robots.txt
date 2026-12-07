@@ -1,0 +1,17 @@
+# robots.txt for Eventika
+# https://eventika.se/
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+# Allow indexing of assets and images
+Allow: /images/
+Allow: /assets/
+
+# Crawl delay to be friendly
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://eventika.se/sitemap.xml
